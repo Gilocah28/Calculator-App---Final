@@ -112,3 +112,6 @@ function handleDeleteLastNumber() {
   const deleteLastNum = currentDisplay.textContent.slice(0, -1);
   currentDisplay.textContent = deleteLastNum;
 }
+
+
+
